@@ -26,7 +26,7 @@
   "private": true,
   "scripts": {
     "build": "yarn clean && tsc",
-    "clean": "rm -rf ./dist .turbo || true",
+    "clean": "if exist dist rmdir /s /q dist & if exist .turbo rmdir /s /q .turbo",
     "format": "prettier --config .prettierrc --write \"src\"",
     "format:check": "prettier --config .prettierrc --check \"src\"",
     "lint": "eslint src",
