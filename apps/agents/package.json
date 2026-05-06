@@ -32,7 +32,7 @@
     "@langchain/langgraph": "^0.4.4",
     "@langchain/langgraph-sdk": "^0.0.107",
     "@langchain/ollama": "^0.2.0",
-    "@langchain/openai": "^0.4.2",
+    "@langchain/openai": "^1.4.5",
     "@mendable/firecrawl-js": "1.10.1",
     "@opencanvas/shared": "*",
     "@supabase/supabase-js": "^2.45.5",
